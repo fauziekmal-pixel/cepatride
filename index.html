@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CepatRide - Solusi beli tanpa datang</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <!-- Navigasi -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg shadow-emerald-200">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold text-gray-900 tracking-tighter italic">Cepat<span class="text-emerald-500">Ride</span></span>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#beranda" class="text-sm font-semibold hover:text-emerald-500 transition">Beranda</a>
+                    <a href="#layanan" class="text-sm font-semibold hover:text-emerald-500 transition">Layanan</a>
+                    <a href="#fitur" class="text-sm font-semibold hover:text-emerald-500 transition">Kenapa Kami</a>
+                    <a href="#testimoni" class="text-sm font-semibold hover:text-emerald-500 transition">Testimoni</a>
+                    <button class="bg-gray-900 text-white px-7 py-3 rounded-2xl font-bold hover:bg-emerald-600 transition shadow-xl shadow-gray-200">Unduh Aplikasi</button>
+                </div>
+
+                <!-- Tombol Menu Mobile -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 text-gray-600">
+                        <i class="fas fa-th-large text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-4 shadow-2xl">
+            <a href="#beranda" class="block font-bold py-2">Beranda</a>
+            <a href="#layanan" class="block font-bold py-2">Layanan</a>
+            <a href="#fitur" class="block font-bold py-2">Kenapa Kami</a>
+            <a href="#testimoni" class="block font-bold py-2">Testimoni</a>
+            <button class="w-full bg-emerald-500 text-white py-4 rounded-2xl font-bold">Download Sekarang</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-gradient pt-40 pb-24 px-4 relative">
+        <div class="blob -top-20 -right-20"></div>
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 space-y-8 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-bold animate-bounce">
+                    <i class="fas fa-star text-xs"></i> Aplikasi No. 1 di Jawa Tengah
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 leading-[1.1]">
+                    Pembeli <span class="text-emerald-500">Senang</span>, Hati pun <span class="text-emerald-500">Tenang</span>.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    Solusi belanja online tanpa datang ke tempat setiap waktu dan kapan saja.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5 justify-center lg:justify-start pt-4">
+                    <button class="bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition transform hover:scale-105 shadow-2xl shadow-emerald-200">
+                        <i class="fab fa-google-play text-2xl"></i>
+                        <div class="text-left">
+                            <p class="text-[10px] uppercase opacity-80 leading-none">Dapatkan di</p>
+                            <p class="text-lg leading-none">Google Play</p>
+                        </div>
+                    </button>
+                    <button class="bg-gray-900 hover:bg-gray-800 text-white px-8 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition transform hover:scale-105 shadow-2xl shadow-gray-300">
+                        <i class="fab fa-apple text-2xl"></i>
+                        <div class="text-left">
+                            <p class="text-[10px] uppercase opacity-80 leading-none">Dapatkan di</p>
+                            <p class="text-lg leading-none">App Store</p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <div class="relative z-10">
+                    <img src=C:\Users\asus\Downloads\Gemini_Generated_Image_szw7g6szw7g6szw7.png
+                         alt="Mitra Driver CepatRide" 
+                         class="rounded-[3rem] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] w-full object-cover aspect-[4/5]">
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-10 -left-10 bg-white p-6 rounded-3xl shadow-2xl flex items-center gap-4 animate-move-slow">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center text-white">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-900">Driver Tervalidasi</p>
+                            <p class="text-xs text-gray-500">100% Identitas Terverifikasi</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-emerald-200/50 rounded-full blur-2xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="py-32 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-4xl font-extrabold mb-6">Layanan Yang Menjawab <br><span class="text-emerald-500">Semua Kebutuhanmu</span></h2>
+                    <p class="text-gray-600 text-lg">Dari pembelian santai hingga pembelian dadakan, kami menyediakan ekosistem lengkap untuk mempermudah hidup Anda.</p>
+                </div>
+                <a href="#" class="text-emerald-600 font-bold flex items-center gap-2 hover:gap-4 transition-all">Lihat Semua Layanan <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Layanan 1 -->
+                <div class="bg-gray-50 p-10 rounded-[2.5rem] card-hover border border-transparent hover:border-emerald-100 group">
+                    <div class="w-20 h-20 bg-white shadow-lg rounded-[2rem] flex items-center justify-center text-emerald-500 text-4xl mb-8 group-hover:bg-emerald-500 group-hover:text-white transition duration-500">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">CepatRide</h3>
+                    <p class="text-gray-600 leading-relaxed">ride gesit yang siap membantu dalam hitungan menit untuk menembus macetnya jalan untuk membeli barang yang anda butuhkan.</p>
+                </div>
+
+                <!-- Layanan 2 -->
+                <div class="bg-gray-50 p-10 rounded-[2.5rem] card-hover border border-transparent hover:border-emerald-100 group">
+                    <div class="w-20 h-20 bg-white shadow-lg rounded-[2rem] flex items-center justify-center text-emerald-500 text-4xl mb-8 group-hover:bg-emerald-500 group-hover:text-white transition duration-500">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">CepatCar</h3>
+                    <p class="text-gray-600 leading-relaxed">terdapat vasilitas mobil pribadi yang siap membawa banyak barang yang anda butuhkan.</p>
+                </div>
+
+                <!-- Layanan 3 -->
+                <div class="bg-gray-50 p-10 rounded-[2.5rem] card-hover border border-transparent hover:border-emerald-100 group">
+                    <div class="w-20 h-20 bg-white shadow-lg rounded-[2rem] flex items-center justify-center text-emerald-500 text-4xl mb-8 group-hover:bg-emerald-500 group-hover:text-white transition duration-500">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">CepatFood</h3>
+                    <p class="text-gray-600 leading-relaxed">Lapar melanda? Pesan makanan dari restoran favoritmu dan biarkan kami yang mengantarkannya panas-panas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur & Keunggulan -->
+    <section id="fitur" class="py-32 bg-gray-900 text-white px-4 rounded-[4rem] mx-4 overflow-hidden relative">
+        <div class="blob opacity-5 top-0 left-0"></div>
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2 space-y-12">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-extrabold mb-8">Mengapa <span class="text-emerald-400">CepatRide</span> Lebih Unggul?</h2>
+                    <p class="text-gray-400 text-lg">Kami mendengarkan setiap feedback untuk menciptakan pengalaman berbelanja online yang belum pernah Anda rasakan sebelumnya.</p>
+                </div>
+
+                <div class="grid gap-8">
+                    <div class="flex gap-6 items-start">
+                        <div class="w-14 h-14 bg-emerald-500/20 rounded-2xl flex-shrink-0 flex items-center justify-center text-emerald-400 border border-emerald-500/30">
+                            <i class="fas fa-fingerprint text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Keamanan Berlapis</h4>
+                            <p class="text-gray-400">Fitur tombol darurat (SOS) dan share pengalaman dalam berbelanja secara real-time untuk menjamin keamanan Anda.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start">
+                        <div class="w-14 h-14 bg-emerald-500/20 rounded-2xl flex-shrink-0 flex items-center justify-center text-emerald-400 border border-emerald-500/30">
+                            <i class="fas fa-coins text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Poin Rewards Melimpah</h4>
+                            <p class="text-gray-400">Setiap transaksi memberikan poin yang bisa ditukarkan dengan voucher makan, atau diskon belanja.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start">
+                        <div class="w-14 h-14 bg-emerald-500/20 rounded-2xl flex-shrink-0 flex items-center justify-center text-emerald-400 border border-emerald-500/30">
+                            <i class="fas fa-bolt text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">Penjemputan Ekstra Cepat</h4>
+                            <p class="text-gray-400">Algoritma cerdas kami menemukan driver terdekat dalam radius kurang dari 1 KM untuk meminimalkan waktu tunggu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&q=80&w=800" 
+                     alt="Fitur Aplikasi" 
+                     class="rounded-[3rem] shadow-2xl brightness-90 border-8 border-gray-800">
+                
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center">
+                    <div class="w-24 h-24 bg-emerald-500 rounded-full flex items-center justify-center text-4xl animate-ping opacity-20 absolute top-0 left-0"></div>
+                    <div class="w-24 h-24 bg-emerald-500 rounded-full flex items-center justify-center text-4xl relative shadow-2xl">
+                        <i class="fas fa-play ml-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="py-32 px-4">
+        <div class="max-w-7xl mx-auto text-center mb-20">
+            <h2 class="text-4xl font-extrabold mb-6">Apa Kata <span class="text-emerald-500">Mereka?</span></h2>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto">Lebih dari 10 juta orang telah mempercayakan perjalanan harian mereka kepada kami.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            <div class="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-gray-100 border border-gray-100">
+                <div class="flex gap-1 text-yellow-400 mb-6">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-8 leading-relaxed">"Semenjak pakai CepatRide, saya tidak pernah lagi kepanasan untuk keluar belanja"</p>
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/150?u=1" class="w-14 h-14 rounded-full border-4 border-emerald-100">
+                    <div class="text-left">
+                        <h5 class="font-bold">sri mulyani</h5>
+                        <p class="text-xs text-gray-500">ibu rumahtangga</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-emerald-500 p-10 rounded-[2.5rem] shadow-2xl shadow-emerald-200 text-white transform md:-translate-y-6">
+                <div class="flex gap-1 text-white mb-6">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="italic mb-8 leading-relaxed">"Layanan CepatFood-nya luar biasa! Makanan sampai masih panas, dan ongkirnya sering gratis dengan promo harian."</p>
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/150?u=2" class="w-14 h-14 rounded-full border-4 border-emerald-400">
+                    <div class="text-left">
+                        <h5 class="font-bold">alfat ramadhani</h5>
+                        <p class="text-xs opacity-80">Mahasiswa</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-gray-100 border border-gray-100">
+                <div class="flex gap-1 text-yellow-400 mb-6">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-8 leading-relaxed">"aplikasi ini sangat membantu karena saya bisa sewaktu waktu berbelanja tanpa harus keluar. Recommended banget buat wanita yang sibuk di kantor!"</p>
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pravatar.cc/150?u=3" class="w-14 h-14 rounded-full border-4 border-emerald-100">
+                    <div class="text-left">
+                        <h5 class="font-bold">sintia amalia</h5>
+                        <p class="text-xs text-gray-500">pekerja kantoran</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-32 pb-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+                <div class="space-y-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center text-white text-xl">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <span class="text-2xl font-extrabold italic">Cepat<span class="text-emerald-500">Ride</span></span>
+                    </div>
+                    <p class="text-gray-500 leading-relaxed">Membangun masa depan mobilitas Indonesia yang cerdas, inklusif, dan ramah lingkungan.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-12 h-12 rounded-2xl bg-white border border-gray-200 flex items-center justify-center text-gray-400 hover:bg-emerald-500 hover:text-white transition shadow-sm"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-2xl bg-white border border-gray-200 flex items-center justify-center text-gray-400 hover:bg-emerald-500 hover:text-white transition shadow-sm"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-2xl bg-white border border-gray-200 flex items-center justify-center text-gray-400 hover:bg-emerald-500 hover:text-white transition shadow-sm"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-8">Pintasan</h4>
+                    <ul class="space-y-4 text-gray-600 font-medium">
+                        <li><a href="#" class="hover:text-emerald-500 transition">Beranda</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Tentang Kami</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Layanan</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Blog Berita</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-8">Bantuan</h4>
+                    <ul class="space-y-4 text-gray-600 font-medium">
+                        <li><a href="#" class="hover:text-emerald-500 transition">Pusat Bantuan</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Hubungi Kami</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="hover:text-emerald-500 transition">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+
+                <div class="bg-emerald-500 p-8 rounded-[2rem] text-white space-y-6">
+                    <h4 class="text-xl font-bold leading-tight">Dapatkan Update Promo Terbaru!</h4>
+                    <div class="relative">
+                        <input type="email" placeholder="Email Anda" class="w-full bg-white/10 border border-white/20 rounded-xl py-3 px-4 text-white placeholder-white/60 focus:outline-none">
+                        <button class="absolute right-2 top-1.5 w-10 h-10 bg-white text-emerald-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-12 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-gray-500 text-sm font-medium">&copy; 2026 CepatRide Indonesia. Dibuat dengan cinta untuk Bangsa.</p>
+                <div class="flex gap-8 text-sm font-bold text-gray-400 uppercase tracking-widest">
+                    <a href="#" class="hover:text-gray-900 transition underline decoration-emerald-500/30 underline-offset-4">Indonesia</a>
+                    <a href="#" class="hover:text-gray-900 transition">English</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle Menu Mobile
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll untuk link jangkar
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animasi muncul saat scroll (Opsional sederhana)
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
